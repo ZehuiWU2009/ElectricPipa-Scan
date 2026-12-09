@@ -14,7 +14,7 @@ result.
 
 | | Content | Size |
 |---|---|---|
-| `dataset/` | The photographs the reconstruction was made from | 79 MB |
+| `dataset/` | The photographs the reconstruction was made from | 80 MB |
 | `scripts/` | The capture plan, the reconstruction scripts and the mask pipeline | 216 KB |
 | `output/` | The reconstruction: splat files, the viewer, the part annotations | 26 MB |
 
@@ -107,7 +107,7 @@ App 里那个模型不是网格，是一片泼溅：几十万个高斯小斑点�
 
 | | 内容 | 体积 |
 |---|---|---|
-| `dataset/` | 重建所用的照片 | 79 MB |
+| `dataset/` | 重建所用的照片 | 80 MB |
 | `scripts/` | 拍摄计划、重建脚本与掩膜流程 | 216 KB |
 | `output/` | 重建结果：泼溅文件、查看器、部位标注 | 26 MB |
 

@@ -1,0 +1,397 @@
+{
+  "version": 2,
+  "tonemapping": "linear",
+  "highPrecisionRendering": false,
+  "background": {
+    "color": [
+      0,
+      0,
+      0
+    ]
+  },
+  "postEffectSettings": {
+    "sharpness": {
+      "enabled": false,
+      "amount": 0
+    },
+    "bloom": {
+      "enabled": false,
+      "intensity": 0.1,
+      "blurLevel": 2
+    },
+    "grading": {
+      "enabled": false,
+      "brightness": 1,
+      "contrast": 1,
+      "saturation": 1,
+      "tint": [
+        1,
+        1,
+        1
+      ]
+    },
+    "vignette": {
+      "enabled": false,
+      "intensity": 0.5,
+      "inner": 0.3,
+      "outer": 0.75,
+      "curvature": 1
+    },
+    "fringing": {
+      "enabled": false,
+      "intensity": 0.5
+    }
+  },
+  "animTracks": [],
+  "cameras": [
+    {
+      "initial": {
+        "position": [
+          -6.5385,
+          0.55,
+          3.425
+        ],
+        "target": [
+          0.0,
+          0.15,
+          -0.35
+        ],
+        "fov": 40
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "position": [
+        0.012,
+        1.31,
+        -0.1
+      ],
+      "title": "琴头",
+      "text": "琴头多做成形如祥云的如意头，取如意吉祥之意，也承托四根弦轴。燕尾头、凤尾头、龙头等形制亦见于传统琵琶。",
+      "camera": {
+        "initial": {
+          "position": [
+            -0.038,
+            1.52,
+            2.1999999999999997
+          ],
+          "target": [
+            0.1971,
+            1.36,
+            -0.1
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "head",
+        "face": "front",
+        "enName": "Head",
+        "enDetail": "The head is usually carved as a jade-like ruyi cloud, a Chinese emblem of good fortune, and frames the four pegs. Swallow-tail, phoenix-tail and dragon forms appear on older instruments."
+      }
+    },
+    {
+      "position": [
+        -0.234,
+        1.03,
+        -0.1
+      ],
+      "title": "弦轴",
+      "text": "弦轴又称轸子，四根分别系子弦、中弦、老弦、缠弦。转轴调弦，正是《琵琶行》里转轴拨弦三两声的那一步；传统用料为牛角或红木，须韧性适中。",
+      "camera": {
+        "initial": {
+          "position": [
+            -0.234,
+            1.19,
+            2.1999999999999997
+          ],
+          "target": [
+            -0.2658,
+            1.03,
+            -0.1
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "pegs_f",
+        "face": "front",
+        "enName": "Tuning pegs",
+        "enDetail": "Also called zhenzi, the four pegs tension the zi, zhong, lao and chan strings. Turning them is the act described in Bai Juyi's Tang poem Pipa Xing. Horn and hardwood are the traditional materials."
+      }
+    },
+    {
+      "position": [
+        -0.029,
+        0.9,
+        -0.1
+      ],
+      "title": "山口",
+      "text": "山口在第一相之上，刻四道弦槽安放琴弦，是空弦振动的起点。古人以山喻其高、以口喻其纳弦，一个名字说尽了它的位置与用处。",
+      "camera": {
+        "initial": {
+          "position": [
+            -0.029,
+            1.06,
+            2.1999999999999997
+          ],
+          "target": [
+            0.1742,
+            0.9,
+            -0.1
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "nut",
+        "face": "front",
+        "enName": "Nut",
+        "enDetail": "Above the first xiang, the nut carries four grooves that fix the speaking length of each open string. Its Chinese name means mountain mouth, describing both its height and its role."
+      }
+    },
+    {
+      "position": [
+        -0.038,
+        0.55,
+        -0.1
+      ],
+      "title": "相",
+      "text": "相是琴颈上部六个按音音位，相邻两音相隔半音，多用牛角、象牙或红木制成。明代朱载堉最早用数学阐明十二平均律，今日琵琶相与品的排布正沿这一律制。",
+      "camera": {
+        "initial": {
+          "position": [
+            -0.038,
+            0.7100000000000001,
+            2.1999999999999997
+          ],
+          "target": [
+            0.1701,
+            0.55,
+            -0.1
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "xiang",
+        "face": "front",
+        "enName": "Xiang",
+        "enDetail": "Six xiang bars on the upper neck, a semitone apart, are cut from horn, ivory or hardwood. The Ming scholar Zhu Zaiyu gave the first mathematical account of equal temperament, the system behind the modern Pipa's layout."
+      }
+    },
+    {
+      "position": [
+        -0.038,
+        -0.39,
+        -0.1
+      ],
+      "title": "品",
+      "text": "品是音箱上的二十四个按音音位，竹制，相邻两品为半音。白居易写大弦嘈嘈如急雨、小弦切切如私语，音阶就落在一根根竹品之间。",
+      "camera": {
+        "initial": {
+          "position": [
+            -0.038,
+            -0.23,
+            2.1999999999999997
+          ],
+          "target": [
+            -0.3392,
+            -0.39,
+            -0.1
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "pin",
+        "face": "front",
+        "enName": "Pin",
+        "enDetail": "Twenty-four bamboo frets run down the body, each a semitone from the next. Bai Juyi heard the loud strings like sudden rain and the soft ones like whispering across just such a scale."
+      }
+    },
+    {
+      "position": [
+        0.074,
+        -1.2,
+        -0.1
+      ],
+      "title": "面板",
+      "text": "面板多用桐木，与背板合抱成梨形音箱，把琴弦的振动送向空中。琵琶二字与果名枇杷同音，梨形琴身取的正是果实圆满的意象。",
+      "camera": {
+        "initial": {
+          "position": [
+            0.074,
+            -0.8799999999999999,
+            4.5
+          ],
+          "target": [
+            0.0936,
+            -1.2,
+            -0.1
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "soundboard",
+        "face": "front",
+        "enName": "Soundboard",
+        "enDetail": "A paulownia soundboard joins the hardwood back into a pear-shaped resonator and radiates the strings. The instrument's name shares its sound with the loquat, whose rounded form the body echoes."
+      }
+    },
+    {
+      "position": [
+        -0.29,
+        -1.7,
+        -0.1
+      ],
+      "title": "覆手",
+      "text": "覆手在面板下端，承托四根琴弦并把振动传入琴面。转轴拨弦三两声，未成曲调先有情，拨弦处正在这覆手之上。",
+      "camera": {
+        "initial": {
+          "position": [
+            -0.35,
+            -1.54,
+            2.1999999999999997
+          ],
+          "target": [
+            -0.3892,
+            -1.7,
+            -0.1
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "bridge",
+        "face": "front",
+        "enName": "Bridge",
+        "enDetail": "The bridge sits low on the soundboard, carrying the strings and passing their vibration into the wood. It is here that the first notes of Pipa Xing are struck."
+      }
+    },
+    {
+      "position": [
+        -0.4,
+        1.0,
+        -0.62
+      ],
+      "title": "弦轴",
+      "text": "从背面可见四根弦轴左右各二，穿过琴头咬住弦孔。传统做法不靠金属螺杆，而用木轴的锥度自锁，调准后不易走音。",
+      "camera": {
+        "initial": {
+          "position": [
+            -0.4,
+            1.16,
+            -2.92
+          ],
+          "target": [
+            -0.4,
+            1,
+            -0.62
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "pegs_b",
+        "face": "back",
+        "enName": "Tuning pegs",
+        "enDetail": "From behind, four pegs pass through the head in two pairs. Traditional pegs lock by their taper rather than by a screw, holding the tuning once it is set."
+      }
+    },
+    {
+      "position": [
+        -0.038,
+        1.1,
+        -0.62
+      ],
+      "title": "凤凰台",
+      "text": "凤凰台在琴头后方，又名琴枕，常刻制作者姓名与制作年月，是传统器物的款识。凤为祥瑞之鸟，此名取凤鸣岐山的吉意；用料有红木、牛角与骨制品。",
+      "camera": {
+        "initial": {
+          "position": [
+            -0.038,
+            1.26,
+            -2.92
+          ],
+          "target": [
+            0.388,
+            1.1,
+            -0.62
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "phoenix",
+        "face": "back",
+        "enName": "Phoenix platform",
+        "enDetail": "Behind the head, the phoenix platform records the maker's name and date, continuing the Chinese tradition of inscriptions. The phoenix is an auspicious bird whose song was said to herald good times. Hardwood, horn and bone are used."
+      }
+    },
+    {
+      "position": [
+        -0.48,
+        -1.2,
+        -0.62
+      ],
+      "title": "背板",
+      "text": "背板多用紫檀、红木等硬木，取整木剖成半瓢形，与面板粘合为共鸣箱。木纹如流水行云，是琵琶音色温厚的来处。",
+      "camera": {
+        "initial": {
+          "position": [
+            -0.48,
+            -0.8799999999999999,
+            -5.22
+          ],
+          "target": [
+            -0.2547,
+            -1.2,
+            -0.62
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "back",
+        "face": "back",
+        "enName": "Back",
+        "enDetail": "Cut from a single piece of dense hardwood, the back is hollowed into a half-gourd and joined to the soundboard. Its flowing grain helps give the Pipa its warm tone."
+      }
+    },
+    {
+      "position": [
+        -0.038,
+        -1.2,
+        -0.35
+      ],
+      "title": "琴腹",
+      "text": "琴腹由面板、背板与侧板围成梨形共鸣腔，侧板厚约数厘米，让音量与余韵得以生长。古人称琴身为半瓢，指的正是这中空如瓢的形制。",
+      "camera": {
+        "initial": {
+          "position": [
+            4.561999999999999,
+            -0.8799999999999999,
+            -0.35
+          ],
+          "target": [
+            -0.038,
+            -1.2,
+            -0.5116
+          ],
+          "fov": 32
+        }
+      },
+      "extras": {
+        "key": "body",
+        "face": "side",
+        "enName": "Body",
+        "enDetail": "The body is a pear-shaped cavity closed by the soundboard, back and ribs. A few centimetres deep, it lets the strings bloom. Classical texts call the shape a half gourd."
+      }
+    }
+  ],
+  "startMode": "default",
+  "hasStartPose": true
+}

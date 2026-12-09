@@ -22,20 +22,23 @@ result.
 
 Two sets, and the second is the one the model was made from.
 
-| File | Frames | Resolution | Where it was shot |
+| Directory | Frames | Resolution | Where it was shot |
 |---|---|---|---|
-| `pipa_hd_dataset.zip` | 115 | 1080 × 1920 | On a rooftop, taken from a video |
-| `pipa_video_3dgs_dataset.zip` | 100 | 1180 × 2740 | Indoors, against a grey backdrop |
+| `dataset/hd/` | 115 | 1080 × 1920 | On a rooftop, taken from a video |
+| `dataset/video/` | 100 | 1180 × 2740 | Indoors, against a grey backdrop |
 
-**`pipa_hd_dataset.zip` is the one the reconstruction came from.** It was cut
-from a video shot on the rooftop, 115 frames at 1080 × 1920, and it is what
-`scripts/run_hd_recon.sh` unpacks and trains on. The frames run around the
-instrument and come back to where they started, so the sequence closes.
+**`dataset/hd/` is the one the reconstruction came from.** It was cut from a
+video shot on the rooftop, 115 frames at 1080 × 1920, and it is what
+`scripts/run_hd_recon.sh` trains on. The frames run around the instrument and
+come back to where they started, so the sequence closes.
 
-**`pipa_video_3dgs_dataset.zip` was the earlier attempt**, photographed
-indoors against a grey backdrop: 100 frames at 1180 × 2740. It is the one
+**`dataset/video/` was the earlier attempt**, photographed indoors against a
+grey backdrop: 100 frames at 1180 × 2740. It is the one
 `scripts/run_3dgs_a800.sh` expects. It is kept here because it is the cleaner
 of the two and worth having.
+
+The frames are numbered in the order they were taken, so `hd_0000.jpg` is the
+first one and `hd_0114.jpg` the last.
 
 Nothing is in the frames but the instrument. The rooftop set shows the
 balcony it was shot on — a railing, a window, the wall of the building, other
@@ -112,14 +115,16 @@ App 里那个模型不是网格，是一片泼溅：几十万个高斯小斑点�
 
 两套，第二套是做出来模型的那套。
 
-| 文件 | 帧数 | 分辨率 | 拍摄地点 |
+| 目录 | 帧数 | 分辨率 | 拍摄地点 |
 |---|---|---|---|
-| `pipa_hd_dataset.zip` | 115 | 1080 × 1920 | 天台上，从一段视频里抽的 |
-| `pipa_video_3dgs_dataset.zip` | 100 | 1180 × 2740 | 室内，灰色幕布前 |
+| `dataset/hd/` | 115 | 1080 × 1920 | 天台上，从一段视频里抽的 |
+| `dataset/video/` | 100 | 1180 × 2740 | 室内，灰色幕布前 |
 
-**`pipa_hd_dataset.zip` 是重建所用的那套。** 从天台上拍的一段视频里抽了 115 帧，`scripts/run_hd_recon.sh` 解压它并训练。帧绕着琴走一圈又回到起点，序列是闭合的。
+**`dataset/hd/` 是重建所用的那套。** 从天台上拍的一段视频里抽了 115 帧，`scripts/run_hd_recon.sh` 训练用的就是它。帧绕着琴走一圈又回到起点，序列是闭合的。
 
-**`pipa_video_3dgs_dataset.zip` 是早先的尝试**，室内灰色幕布前拍的，100 帧、1180 × 2740，`scripts/run_3dgs_a800.sh` 用的是它。留着是因为两套里它更干净。
+**`dataset/video/` 是早先的尝试**，室内灰色幕布前拍的，100 帧、1180 × 2740，`scripts/run_3dgs_a800.sh` 用的是它。留着是因为两套里它更干净。
+
+帧按拍摄顺序编号，`hd_0000.jpg` 是第一张，`hd_0114.jpg` 是最后一张。
 
 画面里除了琴什么都没有。天台那套能看到拍摄的那个阳台——栏杆、窗户、楼房的墙面、远处的其他楼——但没有人、没有手、也没有可读的文字。
 

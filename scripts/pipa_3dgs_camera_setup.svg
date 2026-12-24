@@ -1,6 +1,6 @@
 <svg viewBox="0 0 680 504" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
 <title>Pipa 3DGS - Camera Positions and Lighting</title>
-<desc>Top-down view: the camera stays fixed in front, two softboxes sit at 45 degrees left and right, and the Pipa stands upright on a turntable rotating in 15-degree steps. Side view: three main elevations at level, plus 30 degrees and minus 30 degrees, plus a 60-degree fill angle.</desc>
+<desc>Top-down view: the Pipa hangs still from a clothesline while the camera orbits 360 degrees around it in 15-degree steps; two softboxes stay fixed at 45 degrees left and right. Side view: three camera elevations at level, plus 30 degrees and minus 30 degrees, each making a full orbit, plus a 60-degree fill angle.</desc>
 <style>
   svg { --fg: #1f2328; --muted: #59636e; --bg: #ffffff; --card: #f6f8fa; --border: #d1d9e0; --blue: #0969da; --amber: #bf8700; }
   @media (prefers-color-scheme: dark) {
@@ -27,38 +27,39 @@
 
 <rect x="0" y="0" width="680" height="504" fill="var(--bg)"/>
 <text class="th" x="40" y="30">Pipa 3DGS - Camera Positions and Lighting</text>
-<text class="ts" x="40" y="52">Camera stays fixed; only the Pipa rotates - one full turn at each of three elevations, one frame every 15 degrees.</text>
+<text class="ts" x="40" y="52">Pipa hangs still from a clothesline; the camera makes a full 360° orbit at each elevation in 15° steps.</text>
 
 <rect class="box" x="40" y="72" width="290" height="296" rx="12" stroke-width="0.5"/>
 <text class="th" x="56" y="96">Top-down plan</text>
-<circle cx="185" cy="232" r="76" fill="var(--card)" stroke="var(--border)" stroke-width="0.5"/>
-<circle cx="185" cy="232" r="66" fill="none" stroke="var(--border)" stroke-width="0.5" stroke-dasharray="3 3"/>
-<line x1="185" y1="156" x2="185" y2="149" stroke="var(--muted)" stroke-width="0.5"/>
-<line x1="238" y1="179" x2="243" y2="174" stroke="var(--muted)" stroke-width="0.5"/>
-<line x1="261" y1="232" x2="268" y2="232" stroke="var(--muted)" stroke-width="0.5"/>
-<line x1="238" y1="285" x2="243" y2="290" stroke="var(--muted)" stroke-width="0.5"/>
-<line x1="185" y1="308" x2="185" y2="315" stroke="var(--muted)" stroke-width="0.5"/>
-<line x1="132" y1="285" x2="127" y2="290" stroke="var(--muted)" stroke-width="0.5"/>
-<line x1="109" y1="232" x2="102" y2="232" stroke="var(--muted)" stroke-width="0.5"/>
-<line x1="132" y1="179" x2="127" y2="174" stroke="var(--muted)" stroke-width="0.5"/>
+<text class="tf" x="185" y="114" text-anchor="middle">Camera orbits 360° · 15° steps</text>
+<circle cx="185" cy="232" r="78" fill="none" stroke="var(--blue)" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="185" cy="232" r="62" fill="var(--card)" stroke="var(--border)" stroke-width="0.5"/>
+<line x1="98" y1="232" x2="272" y2="232" stroke="var(--muted)" stroke-width="1"/>
+<rect x="179" y="227" width="12" height="10" rx="2" fill="var(--muted)"/>
 <ellipse cx="185" cy="232" rx="11" ry="34" fill="var(--bg)" stroke="var(--fg)" stroke-width="0.5"/>
 <line x1="182" y1="202" x2="182" y2="262" stroke="var(--fg)" stroke-width="0.5"/>
 <line x1="185" y1="202" x2="185" y2="262" stroke="var(--fg)" stroke-width="0.5"/>
 <line x1="188" y1="202" x2="188" y2="262" stroke="var(--fg)" stroke-width="0.5"/>
-<line x1="185" y1="148" x2="185" y2="192" stroke="var(--blue)" stroke-width="1.5" fill="none" marker-end="url(#arr-blue)"/>
-<rect x="169" y="124" width="32" height="20" rx="4" fill="var(--blue)"/>
-<text class="ts" x="207" y="138" fill="var(--fg)">Fixed camera</text>
+<text class="tf" x="185" y="286" text-anchor="middle">Pipa fixed on clothesline</text>
+<rect x="247" y="222" width="14" height="20" rx="3" fill="var(--blue)"/>
+<line x1="265" y1="224" x2="269" y2="206" stroke="var(--blue)" stroke-width="1.5" fill="none" marker-end="url(#arr-blue)"/>
+<rect x="179" y="145" width="14" height="12" rx="3" fill="var(--blue)"/>
+<rect x="92" y="222" width="14" height="12" rx="3" fill="var(--blue)" opacity="0.55"/>
+<rect x="179" y="307" width="14" height="12" rx="3" fill="var(--blue)" opacity="0.55"/>
 <rect x="110" y="162" width="28" height="16" rx="3" fill="var(--amber)"/>
 <rect x="232" y="162" width="28" height="16" rx="3" fill="var(--amber)"/>
 <line x1="138" y1="176" x2="174" y2="212" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#arr-amber)"/>
 <line x1="232" y1="176" x2="196" y2="212" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#arr-amber)"/>
 <text class="ts" x="56" y="158" fill="var(--fg)">Softbox 45°</text>
 <text class="ts" x="248" y="158" fill="var(--fg)">Softbox 45°</text>
-<text class="tf" x="185" y="338" text-anchor="middle">Upright on turntable; rear stand removed in post</text>
-<text class="tf" x="185" y="356" text-anchor="middle">Plain matte backdrop; CPL tames lacquer glare</text>
+<text class="tf" x="185" y="338" text-anchor="middle">Lights stay fixed; camera moves around the Pipa</text>
+<text class="tf" x="185" y="356" text-anchor="middle">Clothesline + clips removed in post; CPL on lens</text>
 
 <rect class="box" x="350" y="72" width="290" height="296" rx="12" stroke-width="0.5"/>
 <text class="th" x="366" y="96">Side elevation</text>
+<line x1="376" y1="120" x2="486" y2="120" stroke="var(--muted)" stroke-width="1"/>
+<text class="tf" x="376" y="113">Clothesline + clip</text>
+<rect x="426" y="118" width="8" height="12" rx="2" fill="var(--muted)"/>
 <path d="M430 128 C434 128 436 134 436 142 L436 172 L440 172 L440 218 C452 230 458 250 456 275 C454 302 444 318 430 320 C416 318 406 302 404 275 C402 250 408 230 420 218 L420 172 L424 172 L424 142 C424 134 426 128 430 128 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="0.5"/>
 <line x1="430" y1="180" x2="430" y2="310" stroke="var(--fg)" stroke-width="0.5"/>
 <line x1="545" y1="120" x2="458" y2="222" stroke="var(--muted)" stroke-width="0.5" stroke-dasharray="3 3" fill="none" marker-end="url(#arr-muted)"/>
@@ -73,12 +74,12 @@
 <text class="ts" x="565" y="169" fill="var(--fg)">B +30°</text>
 <text class="ts" x="565" y="226" fill="var(--fg)">A Level 0°</text>
 <text class="ts" x="565" y="283" fill="var(--fg)">C -30°</text>
-<text class="tf" x="495" y="342" text-anchor="middle">Three elevations, one full turn each; no zoom</text>
+<text class="tf" x="495" y="342" text-anchor="middle">Camera circles the Pipa at each elevation</text>
 <text class="tf" x="495" y="358" text-anchor="middle">Plus head close-ups and a frontal shift pass</text>
 
 <rect class="box" x="40" y="386" width="190" height="44" rx="8" stroke-width="0.5"/>
 <text class="tc" x="56" y="404">A Level 0°</text>
-<text class="tf" x="56" y="420">24 frames · 15° steps · full view</text>
+<text class="tf" x="56" y="420">24 frames · 15° orbit steps · full view</text>
 <rect class="box" x="245" y="386" width="190" height="44" rx="8" stroke-width="0.5"/>
 <text class="tc" x="261" y="404">B Elevated +30°</text>
 <text class="tf" x="261" y="420">24 frames · top, frets and strings</text>
@@ -90,7 +91,7 @@
 <text class="tf" x="56" y="474">24 frames · head, pegs and nut</text>
 <rect class="box" x="245" y="440" width="190" height="44" rx="8" stroke-width="0.5"/>
 <text class="tc" x="261" y="458">E Elevated +60°</text>
-<text class="tf" x="261" y="474">12 frames · 30° steps · fill gaps</text>
+<text class="tf" x="261" y="474">12 frames · 30° orbit steps · fill gaps</text>
 <rect class="box" x="450" y="440" width="190" height="44" rx="8" stroke-width="0.5"/>
 <text class="tc" x="466" y="458">F Frontal shift</text>
 <text class="tf" x="466" y="474">12 frames · 5 lateral positions</text>

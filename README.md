@@ -77,12 +77,13 @@ GPU time spent on nothing.
 
 ![Pipa 3DGS camera positions and lighting](scripts/pipa_3dgs_camera_setup.svg)
 
-The α6000 stayed fixed in front while the Pipa turned on a turntable in 15°
-steps. Two softboxes sat at 45° left and right, and a CPL filter held down the
-glare on the lacquer. Three elevations — level, +30° and −30° — each made a
-full turn, with a +60° pass to fill gaps, a close-up set for the head and pegs,
-and a short frontal shift pass for parallax. The rear support is removed in
-post. The full angle table is in `scripts/alpha6000_capture_plan.md`.
+The Pipa hung still from a clothesline while the α6000 orbited it on a tripod
+in 15° steps. Two softboxes stayed fixed at 45° left and right, and a CPL
+filter held down the glare on the lacquer. Three elevations — level, +30° and
+−30° — each made a full 360° orbit, with a +60° pass to fill gaps, a close-up
+set for the head and pegs, and a short frontal shift pass for parallax. The
+clothesline and clips are removed in post. The full angle table is in
+`scripts/alpha6000_capture_plan.md`.
 
 ## The result
 
@@ -161,7 +162,7 @@ App 里那个模型不是网格，是一片泼溅：几十万个高斯小斑点�
 
 ![Pipa 3DGS 相机位与灯光布置](scripts/pipa_3dgs_camera_setup.svg)
 
-α6000 固定在正前方，只让琴在转台上按 15° 步进旋转；两盏柔光箱左右各 45°，CPL 压住漆面高光。水平、俯视 +30°、仰视 −30° 三档各转一整圈，另有 +60° 补空洞、琴头弦轴特写组，以及正面平移补视差。背面支架后期排除。完整角度表见 `scripts/alpha6000_capture_plan.md`。
+Pipa 挂在晾衣绳上固定不动，α6000 架在三脚架上绕琴按 15° 步进环绕 360°；两盏柔光箱左右各 45° 固定，CPL 压住漆面高光。水平、俯视 +30°、仰视 −30° 三档各绕一整圈，另有 +60° 补空洞、琴头弦轴特写组，以及正面平移补视差。晾衣绳与挂夹后期排除。完整角度表见 `scripts/alpha6000_capture_plan.md`。
 
 ## 结果
 

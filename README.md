@@ -6,7 +6,7 @@ Gaussian Splatting model of my Pipa that the app shows on its viewing page.
 The model in the app is not a mesh. It is a splat: a few hundred thousand
 Gaussian blobs, each with a position, a colour and an opacity, which the
 device renders from any angle and which you can turn and zoom. It was made
-from photographs of the instrument taken with a turntable, and this repository
+from photographs taken while the camera circled the hanging instrument, and this repository
 holds the photographs, the pipeline that turned them into a splat, and the
 result.
 
@@ -51,7 +51,7 @@ the scripts that drive it:
 
 | Script | What it does |
 |---|---|
-| `alpha6000_capture_plan.md` | The shooting plan, written before the photographs were taken: body settings, the lighting, the turntable, the angle table |
+| `alpha6000_capture_plan.md` | Bilingual shooting plan: body settings, lighting, the hanging setup, the angle table |
 | `pipa_capture_plan_v2.md` | The revised plan for the video set |
 | `run_hd_recon.sh` | The reconstruction from the rooftop frames: COLMAP for the poses, then 30 000 steps of 3DGS |
 | `run_3dgs_a800.sh` | The same for the indoor frames, on an A800 |
@@ -65,8 +65,8 @@ one of the harder things to photograph for this kind of reconstruction. The
 plan says why every setting is what it is: the exposure is locked because
 automatic exposure leaves patches in the result, the polariser is on because
 a highlight on lacquer is read as geometry, the focus is locked once because
-a focus that hunts between frames loses the matches, and the camera stays put
-while the turntable moves.
+a focus that hunts between frames loses the matches, and the Pipa hangs still
+from a clothesline while the camera circles it.
 
 The pipeline refuses to train on a bad reconstruction. `run_hd_recon.sh`
 stops if fewer than 80 per cent of the frames were registered by COLMAP,
@@ -113,7 +113,7 @@ CC BY 4.0 for the photographs and the results. See `LICENSE`.
 
 观琴页上那个 3D 高斯泼溅（3DGS）琵琶模型的照片与重建结果。
 
-App 里那个模型不是网格，是一片泼溅：几十万个高斯小斑点，每个带着位置、颜色和不透明度，由设备从任意角度渲染，可以转、可以缩放。它是用转台拍摄的实琴照片重建出来的，这个仓库里放的就是那些照片、把照片变成泼溅的流程，以及结果。
+App 里那个模型不是网格，是一片泼溅：几十万个高斯小斑点，每个带着位置、颜色和不透明度，由设备从任意角度渲染，可以转、可以缩放。它是让相机绕着挂在晾衣绳上的实琴拍一圈重建出来的，这个仓库里放的就是那些照片、把照片变成泼溅的流程，以及结果。
 
 ## 里面有什么
 
@@ -146,7 +146,7 @@ App 里那个模型不是网格，是一片泼溅：几十万个高斯小斑点�
 
 | 脚本 | 做什么 |
 |---|---|
-| `alpha6000_capture_plan.md` | 拍摄前写下的清单：机身设置、灯光、转台、角度表 |
+| `alpha6000_capture_plan.md` | 中英双语拍摄清单：机身设置、灯光、悬挂与环绕机位、角度表 |
 | `pipa_capture_plan_v2.md` | 视频那套的修订版清单 |
 | `run_hd_recon.sh` | 从天台那批帧做重建：先用 COLMAP 解位姿，再跑 3 万步 3DGS |
 | `run_3dgs_a800.sh` | 室内那批的同样流程，跑在 A800 上 |
@@ -154,7 +154,7 @@ App 里那个模型不是网格，是一片泼溅：几十万个高斯小斑点�
 | `mask_pipeline/` | 掩膜流程：绿幕、给训练器打掩膜补丁的那一步 |
 | `AutoDL_A100_runbook.md` | 租来的那台机器的操作手册 |
 
-清单和照片一样重要。琵琶长约一米、漆面反光、有 24 品和四根细弦，是这类重建里最难拍的东西之一。清单说明了每个设置为什么是那个值：曝光要锁死，因为自动曝光会在结果上留下斑块；偏振镜要装上，因为漆面的高光会被当成几何；焦点一次锁住，因为焦点在帧之间游走会丢掉匹配；相机不动而转动转台。
+清单和照片一样重要。琵琶长约一米、漆面反光、有 24 品和四根细弦，是这类重建里最难拍的东西之一。清单说明了每个设置为什么是那个值：曝光要锁死，因为自动曝光会在结果上留下斑块；偏振镜要装上，因为漆面的高光会被当成几何；焦点一次锁住，因为焦点在帧之间游走会丢掉匹配；琴挂在晾衣绳上不动，相机绕琴走满一圈。
 
 流程会拒绝在坏结果上训练。`run_hd_recon.sh` 在 COLMAP 注册率低于 80% 时会停掉，因为在一台丢掉了大半相机的模型上训练，只等于白烧 GPU。
 

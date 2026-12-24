@@ -73,6 +73,17 @@ stops if fewer than 80 per cent of the frames were registered by COLMAP,
 because a training run on a model that lost most of its cameras is a lot of
 GPU time spent on nothing.
 
+## Camera setup
+
+![Pipa 3DGS camera positions and lighting](scripts/pipa_3dgs_camera_setup.svg)
+
+The α6000 stayed fixed in front while the Pipa turned on a turntable in 15°
+steps. Two softboxes sat at 45° left and right, and a CPL filter held down the
+glare on the lacquer. Three elevations — level, +30° and −30° — each made a
+full turn, with a +60° pass to fill gaps, a close-up set for the head and pegs,
+and a short frontal shift pass for parallax. The rear support is removed in
+post. The full angle table is in `scripts/alpha6000_capture_plan.md`.
+
 ## The result
 
 `output/` holds what came out:
@@ -145,6 +156,12 @@ App 里那个模型不是网格，是一片泼溅：几十万个高斯小斑点�
 清单和照片一样重要。琵琶长约一米、漆面反光、有 24 品和四根细弦，是这类重建里最难拍的东西之一。清单说明了每个设置为什么是那个值：曝光要锁死，因为自动曝光会在结果上留下斑块；偏振镜要装上，因为漆面的高光会被当成几何；焦点一次锁住，因为焦点在帧之间游走会丢掉匹配；相机不动而转动转台。
 
 流程会拒绝在坏结果上训练。`run_hd_recon.sh` 在 COLMAP 注册率低于 80% 时会停掉，因为在一台丢掉了大半相机的模型上训练，只等于白烧 GPU。
+
+## 相机位与灯光布置
+
+![Pipa 3DGS 相机位与灯光布置](scripts/pipa_3dgs_camera_setup.svg)
+
+α6000 固定在正前方，只让琴在转台上按 15° 步进旋转；两盏柔光箱左右各 45°，CPL 压住漆面高光。水平、俯视 +30°、仰视 −30° 三档各转一整圈，另有 +60° 补空洞、琴头弦轴特写组，以及正面平移补视差。背面支架后期排除。完整角度表见 `scripts/alpha6000_capture_plan.md`。
 
 ## 结果
 
